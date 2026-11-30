@@ -1,0 +1,74 @@
+/* Map Search Dropdown Styling */
+.leaflet-control-geosearch form {
+    background: none;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+}
+
+.map-search-container {
+    position: relative;
+    width: 100%;
+}
+
+.map-search-results {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border-radius: 0.75rem;
+    margin-top: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    z-index: 1000;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+}
+
+.dark .map-search-results {
+    background: #1f2937;
+    border-color: #374151;
+}
+
+.map-search-item {
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    border-bottom: 1px solid #f3f4f6;
+    transition: background-color 0.2s;
+}
+
+.dark .map-search-item {
+    border-color: #374151;
+}
+
+.map-search-item:last-child {
+    border-bottom: none;
+}
+
+.map-search-item:hover, .map-search-item.active {
+    background-color: #f9fafb;
+}
+
+.dark .map-search-item:hover, .dark .map-search-item.active {
+    background-color: #374151;
+}
+
+.map-search-label {
+    font-weight: 500;
+    color: #111827;
+    display: block;
+    margin-bottom: 0.125rem;
+}
+
+.dark .map-search-label {
+    color: #f3f4f6;
+}
+
+.map-search-context {
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+.dark .map-search-context {
+    color: #9ca3af;
+}

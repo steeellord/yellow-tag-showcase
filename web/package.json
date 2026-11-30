@@ -1,0 +1,39 @@
+{
+  "name": "campus-taxi",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "prisma generate && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test:cost": "node scripts/test-cost.mjs",
+    "test:price-flow": "node scripts/test-price-flow.mjs",
+    "test:geo": "node scripts/test-geo.mjs"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^6.36.2",
+    "@multiavatar/multiavatar": "^1.0.7",
+    "@prisma/client": "^5.22.0",
+    "framer-motion": "^12.23.26",
+    "leaflet": "^1.9.4",
+    "leaflet-geosearch": "^4.2.2",
+    "lucide-react": "^0.555.0",
+    "next": "^15.1.0",
+    "react-leaflet": "^5.0.0",
+    "swr": "^2.3.7"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.3",
+    "@tailwindcss/postcss": "^4",
+    "@types/leaflet": "^1.9.21",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^15.1.0",
+    "prisma": "^5.22.0",
+    "tailwindcss": "^4",
+    "typescript": "5.9.3"
+  }
+}

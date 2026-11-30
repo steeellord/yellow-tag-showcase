@@ -1,0 +1,240 @@
+generator client {
+  provider = "prisma-client-js"
+  binaryTargets = ["native", "rhel-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model User {
+  id          String   @id @default(uuid())
+  email       String   @unique
+  provider    String   @default("email") // "email", "google"
+  providerId  String?  @unique           // Google ID
+  emailVerified Boolean @default(false)
+  isStudent   Boolean  @default(false)
+  name        String?
+  dept        String?
+  year        String?
+  phone       String?
+
+  gender      String?  // "MALE", "FEMALE", "OTHER"
+  age         Int?
+  registrationNumber String?
+  isProfileComplete Boolean @default(false)
+  uniqueId    String?  @unique
+  trustScore  Int      @default(100)
+  role        String   @default("USER")
+  avatarSeed  String?  // For randomizing avatar without changing ID
+  isBanned    Boolean  @default(false)
+
+  // Verification: simple ID card image upload (replaces OCR system)
+  idCardImageUrl String?
+
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // Ride fields preserved for future re-integration (currently return 0)
+  // ridesHosted and ridesJoined are tracked as counts, not relations
+
+  hostedRides RideOffer[]    @relation("HostedRides")
+  rideRequests RideRequest[] @relation("RideRequests")
+
+  ratings     Rating[]     @relation("ReceivedRatings")
+  givenRatings Rating[]    @relation("GivenRatings")
+  reports     Report[]     @relation("ReceivedReports")
+  notifications Notification[]
+  messages    Message[]
+  conversationParticipants ConversationParticipant[]
+  trustedContacts String[]
+  tokenVersion Int      @default(1)
+  emergencyLogs EmergencyLog[]
+
+  // Broadcast acknowledgements (Phase 4 fix)
+  broadcastAcks BroadcastAck[]
+}
+
+model RideOffer {
+  id             String   @id @default(uuid())
+  hostId         String
+  host           User     @relation("HostedRides", fields: [hostId], references: [id], onDelete: Cascade)
+  origin         String
+  destination    String
+  departureTime  DateTime
+  vehicleType    String
+  vehicleModel   String?
+  vehicleNumber  String?
+  ac             Boolean  @default(false)
+  driverName     String?
+  contactNumber  String?
+  seats          Int
+  seatsTaken     Int      @default(0)
+  price          Float? // Per-person price, recomputed server-side from totalTripCost / seats
+  totalTripCost  Float?
+  genderPref     String? // "ANY" or "SAME_GENDER"
+  notes          String?
+  status         String   @default("OPEN") // "OPEN", "FULL", "COMPLETED", "CANCELLED"
+  originLat      Float
+  originLng      Float
+  destLat        Float
+  destLng        Float
+  requests       RideRequest[]
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@index([departureTime, status])
+  @@index([hostId])
+}
+
+model RideRequest {
+  id          String    @id @default(uuid())
+  rideId      String
+  ride        RideOffer @relation(fields: [rideId], references: [id], onDelete: Cascade)
+  requesterId String
+  requester   User      @relation("RideRequests", fields: [requesterId], references: [id], onDelete: Cascade)
+  status      String    @default("PENDING") // "PENDING", "APPROVED", "REJECTED"
+  seats       Int       @default(1)
+  userName    String?
+  otp         String?
+  isBoarded   Boolean   @default(false)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  @@unique([rideId, requesterId])
+  @@index([rideId])
+  @@index([requesterId])
+}
+
+model SystemSetting {
+  key         String  @id
+  value       String  // JSON encoded value or simple string
+  description String?
+  updatedAt   DateTime @updatedAt
+}
+
+model EmergencyLog {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  // rideId removed — ride system removed
+  location  String?
+  timestamp DateTime @default(now())
+}
+
+model Conversation {
+  id        String   @id @default(cuid())
+  type      String   @default("DM") // "DM" or "GROUP"
+  // rideId removed — ride system removed
+
+  participants ConversationParticipant[]
+  messages     Message[]
+
+  lastMessageAt DateTime @default(now())
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model ConversationParticipant {
+  id             String   @id @default(cuid())
+  conversationId String
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  userId         String
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  lastReadAt     DateTime @default(now())
+  joinedAt       DateTime @default(now())
+
+  @@unique([conversationId, userId])
+}
+
+model Message {
+  id        String   @id @default(cuid())
+
+  conversationId String?
+  conversation   Conversation? @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  // rideId removed — ride system removed
+
+  channel   String? // Legacy support, to be deprecated
+
+  senderId  String
+  sender    User     @relation(fields: [senderId], references: [id], onDelete: Cascade)
+  senderName String?
+
+  content   String
+  readAt    DateTime? // Global read status or used for 1-on-1 logic
+
+  createdAt DateTime @default(now())
+}
+
+model Notification {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type      String
+  message   String
+  read      Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model Rating {
+  id          String   @id @default(uuid())
+  raterId     String
+  rater       User     @relation("GivenRatings", fields: [raterId], references: [id], onDelete: Cascade)
+  ratedUserId String
+  ratedUser   User     @relation("ReceivedRatings", fields: [ratedUserId], references: [id], onDelete: Cascade)
+  score       Int
+  comment     String?
+  createdAt   DateTime @default(now())
+}
+
+model Report {
+  id             String   @id @default(uuid())
+  reporterId     String
+  reportedUserId String
+  reportedUser   User     @relation("ReceivedReports", fields: [reportedUserId], references: [id], onDelete: Cascade)
+  reason         String
+  createdAt      DateTime @default(now())
+}
+
+model Otp {
+  id          String   @id @default(uuid())
+  identifier  String   @unique
+  hash        String
+  attempts    Int      @default(0)
+  lastRequest DateTime @default(now())
+  expiresAt   DateTime
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model GlobalBroadcast {
+  id           String    @id @default(uuid())
+  title        String
+  message      String
+  imageUrl     String?
+  isActive     Boolean   @default(true)
+  createdAt    DateTime  @default(now())
+  startsAt     DateTime  @default(now())
+  expiresAt    DateTime?
+  isPersistent Boolean   @default(true)
+
+  // Per-user acknowledgements (Phase 4 fix — replaces localStorage-only approach)
+  acks BroadcastAck[]
+}
+
+// Tracks which users have acknowledged/dismissed a broadcast
+// Prevents reappearing across devices and sessions
+model BroadcastAck {
+  id          String   @id @default(uuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  broadcastId String
+  broadcast   GlobalBroadcast @relation(fields: [broadcastId], references: [id], onDelete: Cascade)
+  ackedAt     DateTime @default(now())
+
+  @@unique([userId, broadcastId])
+}

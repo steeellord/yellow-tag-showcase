@@ -1,0 +1,14 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="120" fill="#6366F1" /> <!-- Indigo 500 -->
+  
+  <!-- "D" shape -->
+  <path d="M140 120 H220 C320 120 380 180 380 256 C380 332 320 392 220 392 H140 V120 Z" 
+        stroke="white" stroke-width="40" fill="none" />
+        
+  <!-- Nova Spark at the center/edge -->
+  <path d="M380 256 L420 256 M380 256 L380 296 M380 256 L340 256 M380 256 L380 216" stroke="white" stroke-width="10" />
+  <circle cx="380" cy="256" r="20" fill="#FACC15" />
+  
+  <!-- Speed lines -->
+  <path d="M100 200 H120 M100 256 H120 M100 312 H120" stroke="white" stroke-width="20" stroke-linecap="round" />
+</svg>

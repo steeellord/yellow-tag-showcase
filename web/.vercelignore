@@ -1,0 +1,7 @@
+.env*
+.next
+node_modules
+.git
+lint_output.txt
+prisma/dev.db
+tsconfig.tsbuildinfo

@@ -1,0 +1,415 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		11AA01B2C3D4E5F60718293A /* YellowTagApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22BB01C2D3E4F5A60718293A /* YellowTagApp.swift */; };
+		11AA01B2C3D4E5F60718293C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22BB01C2D3E4F5A60718293C /* ContentView.swift */; };
+		11AA01B2C3D4E5F60718293D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22BB01C2D3E4F5A60718293D /* Assets.xcassets */; };
+		11CC02D3E4F5A6B70819301 /* YellowTagAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CC02D3E4F5A6B70819301 /* YellowTagAPI.swift */; };
+		11CC02D3E4F5A6B70819302 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CC02D3E4F5A6B70819302 /* AppStore.swift */; };
+		11CC02D3E4F5A6B70819303 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CC02D3E4F5A6B70819303 /* Design.swift */; };
+		11CC02D3E4F5A6B70819304 /* ExploreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CC02D3E4F5A6B70819304 /* ExploreView.swift */; };
+		11CC02D3E4F5A6B70819305 /* RideDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CC02D3E4F5A6B70819305 /* RideDetailSheet.swift */; };
+		11CC02D3E4F5A6B70819306 /* PostRideFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CC02D3E4F5A6B70819306 /* PostRideFlow.swift */; };
+		11CC02D3E4F5A6B70819307 /* TripsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CC02D3E4F5A6B70819307 /* TripsView.swift */; };
+		11CC02D3E4F5A6B70819308 /* InboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CC02D3E4F5A6B70819308 /* InboxView.swift */; };
+		11CC02D3E4F5A6B70819309 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CC02D3E4F5A6B70819309 /* ProfileView.swift */; };
+		11CC02D3E4F5A6B7081930A /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CC02D3E4F5A6B7081930A /* SignInView.swift */; };
+		BB000000000000000000000B /* Feedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000000000000000000000A /* Feedback.swift */; };
+		BB000100000000000000000B /* Avatars.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000100000000000000000A /* Avatars.swift */; };
+		BB000200000000000000000B /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000200000000000000000A /* DemoData.swift */; };
+		BB000300000000000000000B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = AA000300000000000000000A /* PrivacyInfo.xcprivacy */; };
+		BB000400000000000000000B /* publish.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA000400000000000000000A /* publish.wav */; };
+		BB000500000000000000000B /* sent.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA000500000000000000000A /* sent.wav */; };
+		BB000600000000000000000B /* received.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA000600000000000000000A /* received.wav */; };
+		BB000700000000000000000B /* success.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA000700000000000000000A /* success.wav */; };
+		BB000800000000000000000B /* error.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA000800000000000000000A /* error.wav */; };
+		BB000900000000000000000B /* request.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA000900000000000000000A /* request.wav */; };
+		BB001000000000000000000B /* refresh.wav in Resources */ = {isa = PBXBuildFile; fileRef = AA001000000000000000000A /* refresh.wav */; };
+		BB0099000000000000000B0S /* Safety.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0099000000000000000A0S /* Safety.swift */; };
+		BB0099000000000000000B0E /* Engagement.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0099000000000000000A0E /* Engagement.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		22BB01C2D3E4F5A60718293A /* YellowTagApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YellowTagApp.swift; sourceTree = "<group>"; };
+		22BB01C2D3E4F5A60718293C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		22BB01C2D3E4F5A60718293D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		22BB01C2D3E4F5A60718293E /* YellowTag.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YellowTag.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		22CC02D3E4F5A6B70819301 /* YellowTagAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YellowTagAPI.swift; sourceTree = "<group>"; };
+		22CC02D3E4F5A6B70819302 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		22CC02D3E4F5A6B70819303 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		22CC02D3E4F5A6B70819304 /* ExploreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreView.swift; sourceTree = "<group>"; };
+		22CC02D3E4F5A6B70819305 /* RideDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RideDetailSheet.swift; sourceTree = "<group>"; };
+		22CC02D3E4F5A6B70819306 /* PostRideFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostRideFlow.swift; sourceTree = "<group>"; };
+		22CC02D3E4F5A6B70819307 /* TripsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripsView.swift; sourceTree = "<group>"; };
+		22CC02D3E4F5A6B70819308 /* InboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InboxView.swift; sourceTree = "<group>"; };
+		22CC02D3E4F5A6B70819309 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		22CC02D3E4F5A6B7081930A /* SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
+		4623F16230AA4F4200CA3152 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA000000000000000000000A /* Feedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Feedback.swift"; sourceTree = "<group>"; };
+		AA000100000000000000000A /* Avatars.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Avatars.swift"; sourceTree = "<group>"; };
+		AA000200000000000000000A /* DemoData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DemoData.swift"; sourceTree = "<group>"; };
+		AA000300000000000000000A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = "PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		AA000400000000000000000A /* publish.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Sounds/publish.wav"; sourceTree = "<group>"; };
+		AA000500000000000000000A /* sent.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Sounds/sent.wav"; sourceTree = "<group>"; };
+		AA000600000000000000000A /* received.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Sounds/received.wav"; sourceTree = "<group>"; };
+		AA000700000000000000000A /* success.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Sounds/success.wav"; sourceTree = "<group>"; };
+		AA000800000000000000000A /* error.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Sounds/error.wav"; sourceTree = "<group>"; };
+		AA000900000000000000000A /* request.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Sounds/request.wav"; sourceTree = "<group>"; };
+		AA001000000000000000000A /* refresh.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "Sounds/refresh.wav"; sourceTree = "<group>"; };
+		AA0099000000000000000A0S /* Safety.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Safety.swift"; sourceTree = "<group>"; };
+		AA0099000000000000000A0E /* Engagement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Engagement.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		66FF05A6B7C8D9E0A1B293B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		33CC02D3E4F5A6B70819293A /* YellowTag */ = {
+			isa = PBXGroup;
+			children = (
+				4623F16230AA4F4200CA3152 /* Info.plist */,
+				22BB01C2D3E4F5A60718293A /* YellowTagApp.swift */,
+				22BB01C2D3E4F5A60718293C /* ContentView.swift */,
+				22CC02D3E4F5A6B70819301 /* YellowTagAPI.swift */,
+				22CC02D3E4F5A6B70819302 /* AppStore.swift */,
+				22CC02D3E4F5A6B70819303 /* Design.swift */,
+				22CC02D3E4F5A6B70819304 /* ExploreView.swift */,
+				22CC02D3E4F5A6B70819305 /* RideDetailSheet.swift */,
+				22CC02D3E4F5A6B70819306 /* PostRideFlow.swift */,
+				22CC02D3E4F5A6B70819307 /* TripsView.swift */,
+				22CC02D3E4F5A6B70819308 /* InboxView.swift */,
+				22CC02D3E4F5A6B70819309 /* ProfileView.swift */,
+				22CC02D3E4F5A6B7081930A /* SignInView.swift */,
+				22BB01C2D3E4F5A60718293D /* Assets.xcassets */,
+				AA0099000000000000000A0E /* Engagement.swift */,
+				AA0099000000000000000A0S /* Safety.swift */,
+				AA000000000000000000000A /* Feedback.swift */,
+				AA000100000000000000000A /* Avatars.swift */,
+				AA000200000000000000000A /* DemoData.swift */,
+				AA000300000000000000000A /* PrivacyInfo.xcprivacy */,
+				AA000400000000000000000A /* publish.wav */,
+				AA000500000000000000000A /* sent.wav */,
+				AA000600000000000000000A /* received.wav */,
+				AA000700000000000000000A /* success.wav */,
+				AA000800000000000000000A /* error.wav */,
+				AA000900000000000000000A /* request.wav */,
+				AA001000000000000000000A /* refresh.wav */,
+			);
+			path = YellowTag;
+			sourceTree = "<group>";
+		};
+		33CC02D3E4F5A6B70819293B = {
+			isa = PBXGroup;
+			children = (
+				33CC02D3E4F5A6B70819293A /* YellowTag */,
+				22BB01C2D3E4F5A60718293E /* YellowTag.app */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		44DD03E4F5A6B7C8091A293A /* YellowTag */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 77AA06B7C8D9E0F1A2B293A /* Build configuration list for PBXNativeTarget "YellowTag" */;
+			buildPhases = (
+				66FF05A6B7C8D9E0A1B293A /* Sources */,
+				66FF05A6B7C8D9E0A1B293B /* Frameworks */,
+				66FF05A6B7C8D9E0A1B293C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YellowTag;
+			packageProductDependencies = (
+			);
+			productName = YellowTag;
+			productReference = 22BB01C2D3E4F5A60718293E /* YellowTag.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		55EE04F5A6B7C8D90A1B293A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					44DD03E4F5A6B7C8091A293A = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 77AA06B7C8D9E0F1A2B293B /* Build configuration list for PBXProject "YellowTag" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 33CC02D3E4F5A6B70819293B;
+			packageReferences = (
+			);
+			productRefGroup = 33CC02D3E4F5A6B70819293B;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				44DD03E4F5A6B7C8091A293A /* YellowTag */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		66FF05A6B7C8D9E0A1B293C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB000300000000000000000B /* PrivacyInfo.xcprivacy in Resources */,
+				BB000400000000000000000B /* publish.wav in Resources */,
+				BB000500000000000000000B /* sent.wav in Resources */,
+				BB000600000000000000000B /* received.wav in Resources */,
+				BB000700000000000000000B /* success.wav in Resources */,
+				BB000800000000000000000B /* error.wav in Resources */,
+				BB000900000000000000000B /* request.wav in Resources */,
+				BB001000000000000000000B /* refresh.wav in Resources */,
+				11AA01B2C3D4E5F60718293D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		66FF05A6B7C8D9E0A1B293A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB0099000000000000000B0E /* Engagement.swift in Sources */,
+				BB0099000000000000000B0S /* Safety.swift in Sources */,
+				BB000000000000000000000B /* Feedback.swift in Sources */,
+				BB000100000000000000000B /* Avatars.swift in Sources */,
+				BB000200000000000000000B /* DemoData.swift in Sources */,
+				11AA01B2C3D4E5F60718293A /* YellowTagApp.swift in Sources */,
+				11AA01B2C3D4E5F60718293C /* ContentView.swift in Sources */,
+				11CC02D3E4F5A6B70819301 /* YellowTagAPI.swift in Sources */,
+				11CC02D3E4F5A6B70819302 /* AppStore.swift in Sources */,
+				11CC02D3E4F5A6B70819303 /* Design.swift in Sources */,
+				11CC02D3E4F5A6B70819304 /* ExploreView.swift in Sources */,
+				11CC02D3E4F5A6B70819305 /* RideDetailSheet.swift in Sources */,
+				11CC02D3E4F5A6B70819306 /* PostRideFlow.swift in Sources */,
+				11CC02D3E4F5A6B70819307 /* TripsView.swift in Sources */,
+				11CC02D3E4F5A6B70819308 /* InboxView.swift in Sources */,
+				11CC02D3E4F5A6B70819309 /* ProfileView.swift in Sources */,
+				11CC02D3E4F5A6B7081930A /* SignInView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		88BB07C8D9E0F1A2B3C293A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = YellowTag/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Yellow Tag shows you on the map so you can find rides leaving near you.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Yellow Tag";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INSTALL_PATH = "$(LOCAL_APPS_DIR)";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhishek.drovanova;
+				PRODUCT_NAME = YellowTag;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		88BB07C8D9E0F1A2B3C293B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_NS_ASSERTIONS = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = YellowTag/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Yellow Tag shows you on the map so you can find rides leaving near you.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Yellow Tag";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				INSTALL_PATH = "$(LOCAL_APPS_DIR)";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhishek.drovanova;
+				PRODUCT_NAME = YellowTag;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		88BB07C8D9E0F1A2B3C293C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				INSTALL_PATH = "$(LOCAL_APPS_DIR)";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhishek.drovanova;
+				PRODUCT_NAME = YellowTag;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		88BB07C8D9E0F1A2B3C293D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_NS_ASSERTIONS = NO;
+				INSTALL_PATH = "$(LOCAL_APPS_DIR)";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.abhishek.drovanova;
+				PRODUCT_NAME = YellowTag;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		77AA06B7C8D9E0F1A2B293A /* Build configuration list for PBXNativeTarget "YellowTag" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88BB07C8D9E0F1A2B3C293A /* Debug */,
+				88BB07C8D9E0F1A2B3C293B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		77AA06B7C8D9E0F1A2B293B /* Build configuration list for PBXProject "YellowTag" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				88BB07C8D9E0F1A2B3C293C /* Debug */,
+				88BB07C8D9E0F1A2B3C293D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+
+	};
+	rootObject = 55EE04F5A6B7C8D90A1B293A /* Project object */;
+}

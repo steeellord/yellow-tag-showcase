@@ -1,0 +1,22 @@
+# Secrets — only .env.example is ever committed
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+
+# Local data
+*.db
+*.sqlite
+
+# Build output & tooling
+node_modules/
+.next/
+.vercel/
+*.tsbuildinfo
+DerivedData/
+build/
+xcuserdata/
+.DS_Store
